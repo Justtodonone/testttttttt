@@ -1,0 +1,10 @@
+{
+  "name": "totp-login-system",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@vercel/kv": "^0.2.0",
+    "axios": "^1.6.0",
+    "crypto": "^1.0.1"
+  }
+}
